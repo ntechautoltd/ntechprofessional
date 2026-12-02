@@ -1,0 +1,624 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>N-Tech Professional | Automotive & Architectural Film Calgary</title>
+<meta name="description" content="N-Tech Professional provides paint protection film, windshield protection, window tint, ceramic coating and architectural film solutions in Calgary. Established in 2017.">
+<style>
+:root {
+  --red: #e31b23;
+  --black: #111111;
+  --panel: #1c1c1c;
+  --muted: #b5b5b5;
+  --white: #ffffff;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--black);
+  color: var(--white);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.65;
+}
+a { color: inherit; text-decoration: none; }
+a:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 5px;
+}
+header {
+  background: #101010;
+  border-bottom: 1px solid #333;
+}
+.navbar {
+  max-width: 1320px;
+  margin: auto;
+  padding: 22px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+.logo {
+  font-size: 34px;
+  font-weight: 900;
+  font-style: italic;
+  line-height: 1;
+}
+.logo span { color: var(--red); }
+.logo small {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 5px;
+  font-style: normal;
+  margin-top: 8px;
+}
+nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+nav a {
+  font-size: 13px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+nav a:hover { color: var(--red); }
+.btn {
+  display: inline-block;
+  background: var(--red);
+  color: white;
+  padding: 15px 26px;
+  font-weight: bold;
+  font-size: 14px;
+  border: 1px solid var(--red);
+  transition: .2s;
+}
+.btn:hover { background: #b9141b; }
+.btn-outline {
+  background: transparent;
+  border-color: #777;
+}
+.hero {
+  min-height: 620px;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(110deg, #101010 20%, #202020 70%, #381418);
+  border-bottom: 1px solid #333;
+}
+.hero-content {
+  width: 100%;
+  max-width: 1320px;
+  margin: auto;
+  padding: 90px 5%;
+}
+.eyebrow {
+  color: #ff555b;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+h1 {
+  font-size: clamp(48px, 8vw, 105px);
+  line-height: 1;
+  letter-spacing: -3px;
+  margin: 25px 0;
+}
+h1 span { color: var(--red); }
+.hero p {
+  max-width: 620px;
+  color: var(--muted);
+  font-size: 20px;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 30px;
+}
+.trust {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background: #181818;
+  border-bottom: 1px solid #333;
+  text-align: center;
+  padding: 35px 5%;
+  gap: 20px;
+}
+.trust strong {
+  display: block;
+  font-size: 24px;
+}
+.trust small { color: var(--muted); }
+section {
+  max-width: 1320px;
+  margin: auto;
+  padding: 85px 5%;
+  scroll-margin-top: 20px;
+}
+h2 {
+  font-size: clamp(32px, 5vw, 52px);
+  line-height: 1.1;
+  margin: 15px 0 25px;
+}
+h3 { line-height: 1.3; }
+.intro {
+  color: var(--muted);
+  max-width: 780px;
+  margin-bottom: 35px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.divisions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.card {
+  background: var(--panel);
+  border: 1px solid #353535;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+}
+.card:hover { border-color: var(--red); }
+.card p, .card li { color: var(--muted); }
+.card .link {
+  color: #ff555b;
+  font-weight: bold;
+  margin-top: auto;
+  padding-top: 15px;
+}
+.number {
+  font-size: 13px;
+  letter-spacing: 2px;
+  color: #ff555b;
+}
+.price {
+  font-size: 32px;
+  font-weight: 800;
+  margin: 12px 0;
+}
+.price small {
+  font-size: 12px;
+  color: var(--muted);
+  display: block;
+}
+.packages {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+.packages .card { padding: 24px; }
+.featured { border-top: 4px solid var(--red); }
+ul { padding-left: 20px; }
+.note {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 25px;
+}
+.band {
+  background: #181818;
+  border-top: 1px solid #333;
+  border-bottom: 1px solid #333;
+}
+.brands {
+  display: flex;
+  gap: 45px;
+  flex-wrap: wrap;
+  font-size: 36px;
+  font-weight: 900;
+  font-style: italic;
+  letter-spacing: -1px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px;
+}
+th, td {
+  text-align: left;
+  padding: 16px 10px;
+  border-bottom: 1px solid #444;
+}
+th { color: #ff555b; }
+.contact {
+  background: linear-gradient(120deg, #222, #351417);
+  text-align: center;
+  padding: 85px 5%;
+}
+.contact p { color: #ddd; }
+.contact .actions { justify-content: center; }
+footer {
+  padding: 45px 5%;
+  text-align: center;
+  background: #090909;
+  color: #aaa;
+  font-size: 13px;
+}
+.socials {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin: 25px 0;
+}
+.socials a:hover { color: white; }
+@media (max-width: 1000px) {
+  .packages { grid-template-columns: repeat(2, 1fr); }
+  .grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .navbar { padding: 20px 5%; }
+  nav { gap: 15px; }
+  nav a { font-size: 11px; }
+  .hero { min-height: 520px; }
+  h1 { letter-spacing: -1px; }
+  .hero p { font-size: 17px; }
+  .grid, .divisions, .packages {
+    grid-template-columns: 1fr;
+  }
+  .trust strong { font-size: 17px; }
+  .trust small { font-size: 11px; }
+  section { padding: 55px 5%; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="navbar">
+    <a href="#" class="logo">
+      <span>N</span>-TECH
+      <small>PROFESSIONAL</small>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#automotive">Automotive</a>
+      <a href="#architectural">Architectural</a>
+      <a href="#packages">PPF Packages</a>
+      <a href="#warranty">Warranty</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<div class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">Calgary, Alberta — Est. 2017</div>
+    <h1>
+      PROTECT.<br>
+      CUSTOMIZE.<br>
+      <span>TRANSFORM.</span>
+    </h1>
+    <p>
+      Professional automotive and architectural film solutions.
+      Precision installation. Premium materials.
+      Personalized service.
+    </p>
+    <div class="actions">
+      <a class="btn" href="#contact">REQUEST A FREE QUOTE</a>
+      <a class="btn btn-outline" href="#services">EXPLORE SERVICES</a>
+    </div>
+  </div>
+</div>
+
+<div class="trust">
+  <div>
+    <strong>SINCE 2017</strong>
+    <small>Independent Business</small>
+  </div>
+  <div>
+    <strong>LIFETIME</strong>
+    <small>Automotive Workmanship Warranty</small>
+  </div>
+  <div>
+    <strong>PREMIUM</strong>
+    <small>Materials & Installation</small>
+  </div>
+</div>
+
+<section id="services">
+  <div class="eyebrow">Our Expertise</div>
+  <h2>Two Divisions. One Standard.</h2>
+  <div class="divisions">
+    <article class="card">
+      <div class="number">01 / AUTOMOTIVE</div>
+      <h2>Automotive Protection & Customization</h2>
+      <p>
+        Protect your investment and personalize your vehicle
+        with professional automotive film and coating solutions.
+      </p>
+      <a class="link" href="#automotive">Explore Automotive &rarr;</a>
+    </article>
+    <article class="card">
+      <div class="number">02 / ARCHITECTURAL</div>
+      <h2>Architectural Surface & Glass Solutions</h2>
+      <p>
+        Transform and protect interior surfaces, countertops
+        and architectural glass.
+      </p>
+      <a class="link" href="#architectural">Explore Architectural &rarr;</a>
+    </article>
+  </div>
+</section>
+
+<div class="band">
+<section id="automotive">
+  <div class="eyebrow">Automotive Division</div>
+  <h2>Professional Vehicle Protection</h2>
+  <p class="intro">
+    Premium protection and customization solutions tailored
+    to your vehicle and driving needs.
+  </p>
+
+  <div class="grid">
+    <article class="card">
+      <h3>Paint Protection Film</h3>
+      <p>XPEL ULTIMATE PLUS & ULTIMATE FUSION.
+      Protect your paint from everyday road damage.</p>
+      <div class="price"><small>Starting at</small>$580</div>
+      <a class="link" href="#packages">View Packages &rarr;</a>
+    </article>
+
+    <article class="card">
+      <h3>Windshield Protection Film</h3>
+      <p>XPEL TPU WPF, ExoShield GT3+ and ExoShield ULTRA.</p>
+      <div class="price"><small>Starting at</small>$399</div>
+      <a class="link" href="#contact">Request a Free Quote &rarr;</a>
+    </article>
+
+    <article class="card">
+      <h3>Automotive Window Tint</h3>
+      <p>XPEL PRIME CS, XR and XR PLUS window film.</p>
+      <div class="price"><small>Starting at</small>$160</div>
+      <a class="link" href="#contact">Request a Free Quote &rarr;</a>
+    </article>
+
+    <article class="card">
+      <h3>Ceramic Coating</h3>
+      <p>XPEL FUSION PLUS ceramic coating.
+      Includes single-stage paint correction.</p>
+      <div class="price"><small>Starting at</small>$599</div>
+      <a class="link" href="#contact">Request a Free Quote &rarr;</a>
+    </article>
+
+    <article class="card">
+      <h3>Color Change Vinyl Wrap</h3>
+      <p>Transform your vehicle with custom colors and finishes.</p>
+      <a class="link" href="#contact">Request a Free Quote &rarr;</a>
+    </article>
+
+    <article class="card">
+      <h3>Colored PPF</h3>
+      <p>Combine vehicle customization with paint protection.</p>
+      <a class="link" href="#contact">Request a Free Quote &rarr;</a>
+    </article>
+
+    <article class="card">
+      <h3>Plasti Dip</h3>
+      <p>Removable coating solutions for automotive customization.</p>
+      <a class="link" href="#contact">Request a Free Quote &rarr;</a>
+    </article>
+
+    <article class="card">
+      <h3>Paint Correction</h3>
+      <p>Improve paint clarity, gloss and overall appearance.</p>
+      <a class="link" href="#contact">Request a Free Quote &rarr;</a>
+    </article>
+  </div>
+</section>
+</div>
+
+<section id="packages">
+  <div class="eyebrow">Paint Protection Film</div>
+  <h2>Choose Your Coverage</h2>
+  <p class="intro">
+    Professional XPEL paint protection film packages.
+    Select the coverage that suits your vehicle.
+  </p>
+
+  <div class="packages">
+    <article class="card">
+      <h3>STANDARD</h3>
+      <div class="price"><small>Starting at</small>$580</div>
+      <ul>
+        <li>24" Partial Hood</li>
+        <li>Matching Partial Fenders</li>
+        <li>Mirrors</li>
+        <li>Front Bumper</li>
+      </ul>
+      <a class="link" href="#contact">Get a Quote &rarr;</a>
+    </article>
+
+    <article class="card">
+      <h3>ADVANCED</h3>
+      <div class="price"><small>Starting at</small>$850</div>
+      <ul>
+        <li>Full Hood</li>
+        <li>Partial Fenders</li>
+        <li>Mirrors</li>
+        <li>Front Bumper</li>
+      </ul>
+      <a class="link" href="#contact">Get a Quote &rarr;</a>
+    </article>
+
+    <article class="card featured">
+      <h3>ULTIMATE</h3>
+      <div class="price"><small>Starting at</small>$1,380</div>
+      <ul>
+        <li>Full Hood</li>
+        <li>Full Fenders</li>
+        <li>Mirrors</li>
+        <li>Front Bumper</li>
+        <li>Headlights & Fog Lights</li>
+        <li>A-Pillars & Roofline</li>
+      </ul>
+      <a class="link" href="#contact">Get a Quote &rarr;</a>
+    </article>
+
+    <article class="card">
+      <h3>FULL BODY</h3>
+      <div class="price"><small>Starting at</small>$3,500</div>
+      <ul>
+        <li>Full Exterior Painted Body Panels</li>
+        <li>Comprehensive Paint Protection</li>
+      </ul>
+      <a class="link" href="#contact">Get a Quote &rarr;</a>
+    </article>
+  </div>
+
+  <h3>Additional Protection</h3>
+  <div class="divisions">
+    <article class="card">
+      <h3>A-Pillars & Roofline</h3>
+      <p>Additional coverage for exposed upper front surfaces.</p>
+      <a class="link" href="#contact">Request a Free Quote &rarr;</a>
+    </article>
+    <article class="card">
+      <h3>Wear & Tear Protection</h3>
+      <ul>
+        <li>Door Jambs</li>
+        <li>Door Handle Cups</li>
+        <li>Luggage Area Protection Strip</li>
+      </ul>
+      <a class="link" href="#contact">Request a Free Quote &rarr;</a>
+    </article>
+  </div>
+
+  <p class="note">
+    All prices are in CAD. Final pricing varies depending
+    on vehicle make, model, condition, coverage and product selection.
+  </p>
+</section>
+
+<div class="band">
+<section id="architectural">
+  <div class="eyebrow">Architectural Division</div>
+  <h2>Transform Your Space.</h2>
+  <p class="intro">
+    Professional architectural film solutions for residential
+    and commercial spaces.
+  </p>
+  <div class="grid">
+    <article class="card">
+      <h3>Architectural Surface Wrapping</h3>
+      <p>Texture and color transformation for suitable interior
+      surfaces, cabinetry and furniture.</p>
+      <a class="link" href="#contact">Request a Free Quote &rarr;</a>
+    </article>
+    <article class="card">
+      <h3>Countertop Protection Film</h3>
+      <p>Help protect compatible countertop surfaces from
+      everyday wear and scratches.</p>
+      <a class="link" href="#contact">Request a Free Quote &rarr;</a>
+    </article>
+    <article class="card">
+      <h3>Architectural Window Film</h3>
+      <p>Window tint, solar control and privacy film solutions
+      for residential and commercial glass.</p>
+      <a class="link" href="#contact">Request a Free Quote &rarr;</a>
+    </article>
+  </div>
+</section>
+</div>
+
+<section id="warranty">
+  <div class="eyebrow">Quality & Confidence</div>
+  <h2>Protection You Can Trust.</h2>
+  <div class="brands">
+    <span>XPEL</span>
+    <span>ExoShield</span>
+  </div>
+  <h3>Automotive Warranty & Technical Support</h3>
+  <table>
+    <thead>
+      <tr><th>Product / Service</th><th>Warranty / Support</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Installation Workmanship</td><td>Lifetime</td></tr>
+      <tr><td>Technical Support</td><td>Lifetime</td></tr>
+      <tr><td>XPEL Paint Protection Film</td><td>10 Years</td></tr>
+      <tr><td>ExoShield Windshield Protection Film</td><td>3 Years</td></tr>
+      <tr><td>XPEL TPU Windshield Protection Film</td><td>1 Year</td></tr>
+      <tr><td>XPEL PRIME Window Tint</td><td>10 Years</td></tr>
+    </tbody>
+  </table>
+  <p class="note">
+    Warranty coverage is subject to applicable product and
+    installation warranty terms. Contact us for service-specific details.
+  </p>
+</section>
+
+<div class="band">
+<section id="about">
+  <div class="eyebrow">About N-Tech Professional</div>
+  <h2>Independent. Experienced. Professional.</h2>
+  <p class="intro">
+    Established in 2017, N-Tech Professional is an independently
+    owned and operated automotive and architectural film specialist
+    serving Calgary and the surrounding areas.
+  </p>
+  <p class="intro">
+    Our commitment to precision workmanship, premium materials,
+    personalized service and long-term customer support is at
+    the core of everything we do.
+  </p>
+  <p class="intro">
+    Automotive services are available by appointment only.
+  </p>
+</section>
+</div>
+
+<div class="contact" id="contact">
+  <div class="eyebrow">Get In Touch</div>
+  <h2>Let's Discuss Your Project.</h2>
+  <p>Serving Calgary & Surrounding Areas</p>
+  <p>
+    <a href="tel:+14039180733">403-918-0733</a><br>
+    <a href="mailto:NTechAutoLTD@gmail.com">NTechAutoLTD@gmail.com</a>
+  </p>
+  <div class="actions">
+    <a class="btn"
+       href="mailto:NTechAutoLTD@gmail.com?subject=Free%20Quote%20Request">
+       REQUEST A FREE QUOTE BY EMAIL
+    </a>
+    <a class="btn btn-outline" href="tel:+14039180733">
+      CALL US
+    </a>
+  </div>
+</div>
+
+</main>
+
+<footer>
+  <div class="logo">
+    <span>N</span>-TECH
+    <small>PROFESSIONAL</small>
+  </div>
+  <div class="socials">
+    <a href="https://www.instagram.com/ntechautomotive/"
+       target="_blank" rel="noopener noreferrer">Instagram</a>
+    <a href="https://www.facebook.com/NTechAutomotive/"
+       target="_blank" rel="noopener noreferrer">Facebook</a>
+    <a href="https://share.google/njAADYvUIof77e5ie"
+       target="_blank" rel="noopener noreferrer">Google Business</a>
+  </div>
+  <p>Protect. Customize. Transform.</p>
+  <p>&copy; 2026 N-Tech Professional. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
